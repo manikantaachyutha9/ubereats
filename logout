@@ -1,0 +1,12 @@
+Uber Eats - User Logout Module
+
+Feature: User Session Management
+
+1. Allow users to logout from their account.
+2. Terminate the active user session.
+3. Clear authentication tokens.
+4. Redirect users to the login page.
+5. Display a successful logout message.
+
+Status: Development completed
+Version: 1.0
