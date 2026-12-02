@@ -1,0 +1,13 @@
+iUber Eats - Notification Module
+
+Feature: Customer Notifications
+
+1. Send order confirmation notifications.
+2. Send payment confirmation notifications.
+3. Notify customers about order status changes.
+4. Send promotional offers.
+5. Send estimated delivery updates.
+6. Allow customers to manage notification preferences.
+
+Status: Development completed
+Version: 1.0
