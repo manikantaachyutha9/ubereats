@@ -1,0 +1,13 @@
+Uber Eats - Coupons and Discounts Module
+
+Feature: Promotional Offers
+
+1. Allow customers to apply coupon codes.
+2. Validate coupon expiry dates.
+3. Validate minimum order requirements.
+4. Calculate applicable discounts.
+5. Display available promotional offers.
+6. Prevent unauthorized coupon usage.
+
+Status: Development completed
+Version: 1.0
