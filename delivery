@@ -1,0 +1,13 @@
+Uber Eats - Delivery Tracking Module
+
+Feature: Real-Time Delivery Tracking
+
+1. Assign a delivery partner to the order.
+2. Display delivery partner information.
+3. Track the delivery partner using GPS.
+4. Display estimated delivery time.
+5. Notify customers when the order is picked up.
+6. Notify customers when the order is delivered.
+
+Status: Development completed
+Version: 1.0
