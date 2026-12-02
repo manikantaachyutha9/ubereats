@@ -1,0 +1,13 @@
+Uber Eats - Ratings and Reviews Module
+
+Feature: Customer Feedback
+
+1. Allow customers to rate restaurants.
+2. Allow customers to rate delivery partners.
+3. Allow customers to submit written reviews.
+4. Display average restaurant ratings.
+5. Allow customers to upload food pictures.
+6. Allow customers to report inappropriate reviews.
+
+Status: Development completed
+Version: 1.0
