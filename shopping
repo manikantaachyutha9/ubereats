@@ -1,0 +1,13 @@
+Uber Eats - Shopping Cart Module
+
+Feature: Cart Management
+
+1. Allow customers to add food items to the cart.
+2. Allow customers to remove food items.
+3. Increase or decrease item quantities.
+4. Calculate the total order amount.
+5. Calculate applicable taxes and delivery charges.
+6. Allow customers to proceed to checkout.
+
+Status: Development completed
+Version: 1.0

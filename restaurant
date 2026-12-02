@@ -1,0 +1,13 @@
+Uber Eats - Restaurant Search Module
+
+Feature: Restaurant and Food Search
+
+1. Search restaurants by name or location.
+2. Search food items by category.
+3. Filter restaurants by customer ratings.
+4. Filter food items by price.
+5. Display nearby restaurants.
+6. Display recently searched restaurants.
+
+Status: Development completed
+Version: 1.0
